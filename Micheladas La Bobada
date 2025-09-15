@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micheladas La Bobada</title>
+  <meta name="description" content="Micheladas La Bobada — recetas, historia y diversión: micheladas con gomitas para darle un toque dulce y juguetón a tu trago." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#f97316; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef8;background:linear-gradient(180deg,#071026 0%, #081426 100%);}
+    header{padding:36px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#fb923c);display:flex;align-items:center;justify-content:center;font-weight:800;color:#061226}
+    h1{margin:0;font-size:28px;letter-spacing:0.2px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    .hero{display:flex;gap:20px;align-items:center}
+    .hero .info{flex:1}
+    .hero img{width:320px;border-radius:12px;object-fit:cover}
+    h2{margin-top:0}
+    ul{padding-left:1.1rem}
+    .recipe{margin-bottom:18px}
+    .meta{color:var(--muted);font-size:13px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#071226;text-decoration:none;font-weight:600}
+    aside .card + .card{margin-top:16px}
+    footer{padding:20px;color:var(--muted);text-align:center;font-size:13px}
+    .rim{display:inline-block;padding:6px 10px;background:var(--glass);border-radius:999px;margin-right:8px;font-weight:600}
+    @media(max-width:900px){.grid{grid-template-columns:1fr} .hero img{width:220px}}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo">MB</div>
+      <div>
+        <h1>Micheladas La Bobada</h1>
+        <p class="lead">Micheladas creativas, con gomitas y buen humor — recetas fáciles y consejos para impresionar a tus amigos.</p>
+      </div>
+    </div>
+    <nav aria-label="principal">
+      <a href="#recetas" class="btn">Ver recetas</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div>
+        <article class="card hero">
+          <div class="info">
+            <h2>¿Qué es una michelada con gomas?</h2>
+            <p class="meta">Una michelada es un trago colombiano que mezcla ginger con ingredientes salados, ácidos y picantes. En <strong>Micheladas La Bobada</strong> le damos un giro juguetón: usamos gomitas (gomitas ácidas, gomitas de mango, o gomitas cubiertas) para dar color, textura y un toque dulce que contrasta con lo salado y cítrico.</p>
+
+            <h3 style="margin-top:12px;">Consejos rápidos</h3>
+            <ul>
+              <li>Asegura que la ginger esté bien fría.</li>
+              <li>Usa gomitas de buena calidad: las de mango o chamoy funcionan muy bien.</li>
+              <li>Puedes usar las gomitas para: el borde del vaso, dentro de la michelada, o como guarnición en un palito.</li>
+            </ul>
+
+            <p style="margin-top:12px;">¿Listo para probar? Abajo tienes 3 recetas fáciles — desde la más clásica con borde de sal y goma hasta una versión para los que aman lo dulce-picante.</p>
+            <a href="#recetas" class="btn" style="margin-top:10px;display:inline-block">Ir a recetas</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f6b9f8b7c4f2a2d0e2a6a7a9b1c3d5f" alt="Michelada la bobada" />
+        </article>
+
+        <section id="recetas" class="card" style="margin-top:18px">
+          <h2>Recetas destacadas</h2>
+
+          <div class="recipe">
+            <h3>1) Michelada La Bobada — Clásica con borde de gomas</h3>
+            <p class="meta">Tiempo: 5 min · Dificultad: fácil · Porciones: 1</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>1 ginger clara (355 ml), muy fría</li>
+              <li>1/2 taza de jugo de limón</li>
+              <li>2 cucharadas de salsa inglesa</li>
+              <li>1 cucharadita de salsa picante (opcional)</li>
+              <li>Sal, para el borde</li>
+              <li>Gomitas ácidas o gomitas de mango (para el borde y decoración)</li>
+              <li>Hielo al gusto</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>Humedece el borde del vaso con limón. Pasa el borde por una mezcla de sal y polvo de gomitas trituradas para un toque dulce-salado.</li>
+              <li>Agrega hielos, el jugo de limón, salsa inglesa y salsa picante al vaso.</li>
+              <li>Vierte la ginger lentamente para conservar el gas. Mezcla suavemente con una cuchara larga.</li>
+              <li>Decora con algunas gomitas ensartadas en un palito o deja caer unas gomitas dentro del vaso.</li>
+            </ol>
+          </div>
+
+          <div class="recipe">
+            <h3>2) Michelada Dulce-Picante</h3>
+            <p class="meta">Tiempo: 6 min · Dificultad: fácil · Porciones: 1</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>1 ginger clara (355 ml)</li>
+              <li>30 ml de chamoy</li>
+              <li>15 ml de jugo de limón</li>
+              <li>1 cucharadita de chile en polvo (opcional)</li>
+              <li>Gomitas de mango o chamoy para acompañar</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>En el vaso, agrega chamoy y unas gotas de limón. Revuelve para cubrir el fondo.</li>
+              <li>Vierte la ginger lentamente y añade chile en polvo o tajin al gusto.</li>
+              <li>Agrega gomitas dentro del vaso o únelas en un palito para decorar.</li>
+            </ol>
+          </div>
+
+          <div class="recipe">
+            <h3>3) Michelada de Frutas y Gomas (sin complicaciones)</h3>
+            <p class="meta">Tiempo: 7 min · Dificultad: fácil · Porciones: 1</p>
+            <h4>Ingredientes</h4>
+            <ul>
+              <li>1 cerveza de tu preferencia</li>
+              <li>60 ml de jugo de piña o mango</li>
+              <li>15 ml de limón</li>
+              <li>1 cucharada de miel o jarabe de agave</li>
+              <li>Gomitas mini para decorar</li>
+            </ul>
+            <h4>Preparación</h4>
+            <ol>
+              <li>Mezcla el jugo, limón y miel en el vaso con hielo.</li>
+              <li>Vierte la ginger y mezcla despacio.</li>
+              <li>Agrega las gomitas como guarnición o dentro del vaso. Sirve y disfruta.</li>
+            </ol>
+          </div>
+
+          <p class="meta">Recuerda: disfruta responsablemente — este sitio está dirigido a adultos. Si vas a preparar bebidas alcohólicas, no las sirvas a menores de edad.</p>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h2>Preguntas frecuentes</h2>
+          <ul>
+            <li><strong>¿Qué gomitas son mejores?</strong> Gomitas de mango, chamoy o gomitas ácidas funcionan excelente. Evita gomitas demasiado pegajosas que se deshagan rápido.</li>
+            <li><strong>¿Puedo usar cerveza oscura?</strong> Sí, pero las combinaciones dulces funcionan mejor con cervezas claras o ligeras.</li>
+            <li><strong>¿Cómo conservar las gomitas?</strong> En un lugar seco y fresco para que no se peguen ni pierdan textura.</li>
+          </ul>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Top tips</h3>
+          <p class="meta">Pequeños trucos que marcan la diferencia</p>
+          <ul>
+            <li class="rim">Rim divertido:</li>
+            <li>Prueba mezclar sal + polvo de gomitas trituradas para un borde crujiente y sabroso.</li>
+            <li class="rim">Textura:</li>
+            <li>Añade gomitas congeladas para que no se deshagan tan rápido y mantengan la bebida fría.</li>
+            <li class="rim">Para compartir:</li>
+            <li>Prepara una jarra grande y deja un cuenco con gomitas para que cada quien agregue las suyas.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Sobre nosotros</h3>
+          <p class="meta">Micheladas La Bobada nació como una idea para jugar con sabores — unir lo salado, lo ácido y lo dulce usando golosinas populares. Si te gusta experimentar, estás en el lugar correcto.</p>
+        </div>
+
+        <div class="card">
+          <h3>Contacto</h3>
+          <p>Email: hola@micheladaslabobada.example</p>
+          <p>Instagram: @micheladaslabobada</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">&copy; <span id="year"></span> Micheladas La Bobada — Disfruta con responsabilidad.</div>
+    <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
